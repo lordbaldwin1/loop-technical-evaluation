@@ -26,15 +26,15 @@ export class ProjectsPage {
   getColumn(name: string) {
     return this.board
       .locator(this.columnSelector)
-      .filter({ 
-        has: this.page.getByRole("heading", { name }) 
+      .filter({
+        has: this.page.getByRole("heading", { name })
       });
   }
 
   getCard(column: Locator, cardName: string) {
     return column.locator(this.cardSelector).filter({
       has: this.page.getByRole("heading", { name: cardName })
-    })
+    });
   }
 
   getTags(card: Locator) {

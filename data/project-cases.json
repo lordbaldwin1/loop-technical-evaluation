@@ -1,0 +1,38 @@
+[
+  {
+    "expectedProject": "Web Application",
+    "expectedColumn": "To Do",
+    "expectedCard": "Implement user authentication",
+    "expectedTags": ["Feature", "High Priority"]
+  },
+  {
+    "expectedProject": "Web Application",
+    "expectedColumn": "To Do",
+    "expectedCard": "Fix navigation bug",
+    "expectedTags": ["Bug"]
+  },
+  {
+    "expectedProject": "Web Application",
+    "expectedColumn": "In Progress",
+    "expectedCard": "Design system updates",
+    "expectedTags": ["Design"]
+  },
+  {
+    "expectedProject": "Mobile Application",
+    "expectedColumn": "To Do",
+    "expectedCard": "Push notification system",
+    "expectedTags": ["Feature"]
+  },
+  {
+    "expectedProject": "Mobile Application",
+    "expectedColumn": "In Progress",
+    "expectedCard": "Offline mode",
+    "expectedTags": ["Feature", "High Priority"]
+  },
+  {
+    "expectedProject": "Mobile Application",
+    "expectedColumn": "Done",
+    "expectedCard": "App icon design",
+    "expectedTags": ["Design"]
+  }
+]

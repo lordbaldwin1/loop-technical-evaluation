@@ -1,30 +1,15 @@
 import { test as base, expect } from "@playwright/test";
 import { LoginPage } from "../pages/LoginPage";
 import { ProjectsPage } from "../pages/ProjectsPage";
-import { PROJECT_CASES, TEST_USER, type TestUser } from "../data/schema";
+import { PROJECT_CASES, TEST_USER } from "../data/schema";
 
-type Fixtures = {
-  loginPage: LoginPage;
-  projectsPage: ProjectsPage;
-  testUser: TestUser;
-};
-
-const test = base.extend<Fixtures>({
-  loginPage: async ({ page }, use) => {
+const test = base.extend<{ projectsPage: ProjectsPage }>({
+  projectsPage: async ({ page }, use) => {
     const loginPage = new LoginPage(page);
-    await use(loginPage);
-  },
-
-  testUser: async ({ }, use) => {
-    await use(TEST_USER);
-  },
-
-  projectsPage: async ({ page, loginPage, testUser }, use) => {
-    const projectsPage = new ProjectsPage(page);
-
     await loginPage.goto();
-    await loginPage.login(testUser);
+    await loginPage.login(TEST_USER);
 
+    const projectsPage = new ProjectsPage(page);
     await use(projectsPage);
   },
 });

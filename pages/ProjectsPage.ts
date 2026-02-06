@@ -1,11 +1,5 @@
 import { Locator, Page } from "@playwright/test";
 
-// Task: Login Automation
-
-// TODO: use data-driven techniques
-// Drive test scenarios from a JSON object
-// Minimize code duplication
-
 export class ProjectsPage {
   private readonly page: Page;
   readonly header: Locator;
